@@ -1,0 +1,19 @@
+name: pmi-fba
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+  - https://repo.anaconda.com/pkgs/msys2
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - pandas
+  - matplotlib
+  - scipy
+  - requests
+  - cobra
+  - biopython
+  - nbstripout
+  - numpy
+  - seaborn
+prefix: C:\Users\whale\anaconda3\envs\pmi-fba
